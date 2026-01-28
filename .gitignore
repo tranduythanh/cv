@@ -1,0 +1,41 @@
+# LaTeX intermediate files
+*.aux
+*.dvi
+*.log
+*.bak
+*.bbl
+*.blg
+*.brf
+*.copt
+*.cut
+*.doctest
+*.ent
+*.fls
+*.fmt
+*.lof
+*.lot
+*.nav
+*.out
+*.pre
+*.pyg
+*.snm
+*.synctex.gz
+*.toc
+*.run.xml
+*.vrb
+*.fdb_latexmk
+
+# PDF output (optional, depending on whether you want to track the PDF)
+# *.pdf
+# Un-comment the above line to ignore PDFs. Usually, for a CV, you might want to track the PDF or not.
+# Given "main.pdf" is present, I'll leave it commented out by default so it can be tracked if desired,
+# but often people ignore generated PDFs. I'll add it as ignored by default for LaTeX projects unless it's a final release.
+# Actually, for a CV repo, often the PDF is the artifact people want to see.
+# I will ignore it by default as it is a build artifact, but user can force add it if they want.
+*.pdf
+
+# Editors
+.vscode/
+*.swp
+*~
+.DS_Store
