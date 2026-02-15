@@ -1,128 +1,141 @@
-
+\PassOptionsToPackage{hidelinks}{hyperref}
 \documentclass[11pt,a4paper,sans]{moderncv}
 \moderncvstyle{classic}
 \moderncvcolor{blue}
 
 \usepackage[utf8]{inputenc}
+\usepackage[T5]{fontenc}
+\usepackage[vietnamese,english]{babel}
 \usepackage[scale=0.85]{geometry}
 \usepackage{enumitem}
 \usepackage{tabularx, booktabs}
+\usepackage[none]{hyphenat} % Disable hyphenation
 
 % Personal data
-\name{Tran Duy}{Thanh}
-% \title{Statistics and Explainable AI Enthusiast}
-\address{Dalat City, Lam Dong, Vietnam}
+\name{Trần Duy}{Thanh}
+% \title{Research Student at OUCRU | Applied Mathematics}
+% \address{Dalat City, Lam Dong, Vietnam}
 \phone[mobile]{+84~90~362~7423}
 \email{fbtranduythanh@gmail.com}
-\social[github]{github.com/tranduythanh}
+\social[github]{tranduythanh}
 
 \begin{document}
 
 \makecvtitle
 
+\section{Profile}
+\cvitem{}{
+Graduate student in Applied Mathematics (MFVMA) and Research Student Intern at OUCRU (TB Group). Full-time software engineer since 2014, with 10+ years of experience building reliable systems and reproducible analytical workflows. Interested in biostatistics and reproducible data analysis for TB clinical research (TB/TBM). Strong foundation in statistical analysis and Python/R, with ongoing training in ODE-based modeling through master's coursework. Comfortable collaborating with multidisciplinary teams and delivering clear, well-documented, interpretable results.
+}
+
 \section{Education}
-\cventry{2009 -- 2014}{\textbf{Electronics and Electrical Engineering (incomplete)}}{Ho Chi Minh City University of Technology (HCMUT)}{}{
-Admitted to the undergraduate program in 2009. Discontinued in 2014 to pursue full-time professional work in embedded systems engineering and then software engineering.}{}
+\cventry{2006 -- 2009}{\textbf{Physics Specialization}}{Lê Khiết High School for the Gifted}{Quảng Ngãi.}{}{}
 
-\cventry{2020 -- 2024}{\textbf{B.Sc. in Mathematics and Informatics}}{Dalat University, Dalat City}{GPA: \textbf{3.57}/4.0}{
-Discovered a strong interest in mathematics in 2018. Following a period of independent study, formally enrolled in 2020 and graduated in 2024.}{}
+\cventry{2009 -- 2014}{\textbf{Electronics and Electrical Engineering (incomplete)}}{Hồ Chí Minh City University of Technology}{}{
+Discontinued in 2014 to pursue full-time professional work in embedded systems engineering and software engineering.}{}
 
+\cventry{2020 -- 2024}{\textbf{B.Sc. in Mathematics and Informatics}}{Dalat University, Dalat City}{GPA: \textbf{3.57}/4.0}{}{}
+
+\cventry{July 2025 -- Present}{\textbf{Graduate Student, Master in Applied Mathematics}}{France--Vietnam Master Program in Applied Mathematics (MFVMA)}{Hồ Chí Minh City.}{}{
+Selected Coursework: \textit{Advanced Statistics, Probability, Theoretical PDEs, Mathematical Aspects of Data Science, Optimization for Machine Learning, Modelling \& Scientific Computing}.}{}
+
+\section{Research Experience}
 \cvitem{2024}{
-\textbf{Graduation Thesis}, \textit{Dalat University},
+\textbf{Graduation Thesis}, \textit{Dalat University}
 \begin{itemize}[leftmargin=1.5em,nosep]
     \item Title: \textit{A Linear Regression Approach and Data Visualization}.
-    \item Supervisor: Dr. Huynh Bao Tuyen.
-    \item Focus: Combining proof-based mathematical thinking with practical data analysis and visualization using R.
-    \end{itemize}
-}
-\vspace{0mm}
-\cventry{July 2025 -- Present}{\textbf{Graduate Student, France--Vietnam Master Program in Applied Mathematics (MFVMA)}}{Ho Chi Minh City}{}{Pursuing advanced studies in statistics, PDEs, Optimization within the MFVMA program.}{}
-
-
-\section{Projects}
-\cvitem{DLBookVN}{
-\textbf{Co-founder and Coordinator (since 2018)} A non-profit initiative to translate the book \textit{Deep Learning} by Goodfellow, Bengio, and Courville into Vietnamese.
-\begin{itemize}[leftmargin=1.5em, nosep]
-    \item Officially licensed by MIT Press
-    \item Led recruitment and coordination of over 60 contributors
-    \item Managed editorial and publication workflows
-    \item 1,000+ copies printed and distributed as of 2024
-    \item Proceeds donated to the "Rural Book Transformation" program
-    \item \textit{Website:} \httplink{https://dlbookvn.gitlab.io/about}
+    \item Supervisor: Dr. \textbf{Huỳnh Bảo Tuyên}.
+    \item Applied linear regression to real-world datasets; performed model diagnostics, interpretation, and reporting using R.
 \end{itemize}
 }
-\cvitem{SchubertPy}{
-\textbf{Co-author and Developer (2024)}  
-Developed a Python package for symbolic computations on the Grassmannian, including quantum Pieri rules, Giambelli formulae, and Schubert class operations.  
-\begin{itemize}[leftmargin=1.5em, nosep]
-    \item Worked with Professor Dang Tuan Hiep’s team at Dalat University to translate core algorithms from Anders Buch’s Maple library and validate results in Schubert calculus.
-    \item Enabled support for classical, orthogonal, and isotropic Grassmannians.
-    \item Integrated functionalities with SageMath for enhanced symbolic computations.
-    \item Open-source project available at: \url{https://github.com/tranduythanh/schubertpy}
+
+\cventry{Jan 2026 -- Present}{\textbf{Research Student (Internship)}}{Oxford University Clinical Research Unit (OUCRU)}{TB Group}{}{
+\begin{itemize}[leftmargin=1.5em,nosep]
+    \item Project: Mathematical model of bacterial clearance and host inflammatory dynamics in TBM.
+    \item Supervisors: Prof. \textbf{Gaël Raoul} \& Dr. \textbf{Lê Thanh Hoàng Nhật}.
+    \item Developing a parsimonious within-host ODE model linking CSF bacterial burden and host inflammatory response.
+    \item Conducting sensitivity analysis and structural identifiability analysis to assess model robustness.
+    \item Working with clinical researchers to refine assumptions and interpret modeling results.
 \end{itemize}
 }
 
 \section{Languages}
 \cvitem{Vietnamese}{Native speaker}
 \cvitem{English}{IELTS 6.5}
-                 
-\newpage
-\section{Skills}
-\cvitem{Programming}{Python, R, Go, C/C++}
-\cvitem{Tools}{Professional LaTeX writing, Git, Linux, Docker}
-\cvitem{Data Analysis}{Statistical modeling, regression analysis, visualization in R, Python}
-% \cvitem{Proof Assistants}{Formalization of mathematical theorems using Lean4}
-\cvitem{Soft Skills}{Project planning, remote collaboration, self-directed learning, proactive communication, cross-cultural teamwork}
 
+\newpage
+
+\section{Skills}
+\cvitem{Data Analysis}{Regression, hypothesis testing, exploratory analysis; visualization in R}
+\cvitem{Programming}{Python, R, Go, C/C++}
+\cvitem{Tools}{Git, Docker, Linux}
+\cvitem{Collaboration}{Planning, remote teamwork, proactive communication}
+\cvitem{Databases}{Schema design, query optimization, and operational maintenance}
+
+\section{Projects}
+
+\cvitem{DLBookVN}{\textbf{Open Science Community Initiative (2018--2022)} \newline
+Co-founded the Vietnamese translation project for \textit{Deep Learning} (Goodfellow et al.), licensed by MIT Press. Led project management, translation/editing workflows, and technical review; coordinated 60+ contributors and maintained terminological consistency.
+\newline
+Project: \url{https://dlbookvn.gitlab.io}
+}
+
+\cvitem{SchubertPy}{\textbf{Python Package for Symbolic Mathematics (2024)} \newline
+Developed \textbf{schubertpy}, an open-source package for symbolic computations on Grassmannians (including orthogonal/isotropic variants). Implemented core algorithms (e.g., Quantum Pieri rules, Giambelli formulae) and collaborated with Prof. \textbf{Đặng Tuấn Hiệp} on validation and correctness, with attention to testing and integration with SageMath.
+\newline
+Open-source: \url{https://github.com/tranduythanh/schubertpy}
+}
 
 \section{Awards and Honors}
+\cvitem{2008}{Bronze Medal in Physics, 30th April Traditional Olympic}
 \cvitem{2022}{Bronze Medal in Algebra, Vietnam National Student Mathematics Olympiad}
 \cvitem{2023}{\textbf{Gold Medal} in Algebra, Vietnam National Student Mathematics Olympiad}
 \cvitem{2023}{Vallet Scholarship awarded by Rencontres du Vietnam for academic and research excellence}
-\cvitem{2023}{Scholarship recipient under the National Program for the Development of Mathematics (NPDM, 2021–2030)}
-\cvitem{2024}{Scholarship recipient under the National Program for the Development of Mathematics (NPDM, 2021–2030)}
+\cvitem{2023}{Scholarship recipient under the National Program for the Development of Mathematics}
+\cvitem{2024}{Scholarship recipient under the National Program for the Development of Mathematics}
 
 \section{Industry Experience}
-\cvitem{2014 -- Present}{
-More than 11 years of experience in software development, primarily as a backend developer.
+
+\cventry{2013 -- 2016}{\textbf{Hardware--Software Developer}}{Silicon Straits Saigon}{}{}{
 \begin{itemize}[leftmargin=1.5em, nosep]
-    \item 5 years at startups, 6+ years working remotely for international companies
-    \item Developed strong skills in distributed collaboration, project tracking, and cross-functional communication
-    \item Participated in AI/ML development projects using Python
+    \item Built and deployed \textit{AdsBox}, a Raspberry Pi--based digital signage solution for TV advertising; rolled out to nearly 70 7-Eleven stores in Jakarta, Indonesia, and maintained deployment workflows.
+    \item Contributed to a Go-based taxi-booking backend for a major taxi operator in Indonesia.
+    \item Designed and prototyped PCB/Arduino hardware for an internal Smart Home IoT initiative.
+\end{itemize}
+}
+
+\cventry{2016 -- 2017}{\textbf{NLP Developer}}{Fi Technology Co., Ltd.}{Vietnam}{}{
+\begin{itemize}[leftmargin=1.5em, nosep]
+    \item Built NLP prototypes for Vietnamese text classification, including topic, intent, and emotion detection.
+    \item Performed feature engineering and model evaluation; implemented Python research code and Go production services.
 \end{itemize}
 }
 
 
-\section{Research Interests}
-\cvitem{}{
-I am primarily focused on Statistics, Partial Differential Equations (PDEs), and their intersection, with supporting interests in Proof Assistants (Lean 4), Trustworthy and Explainable AI, and computational tools bridging coding and mathematics. 
-}
-\cvitem{}{
-I remain open to extending my work toward areas such as Physics, Biomedical Applications, or Finance, where mathematical methods can provide interpretable and reliable solutions to real-world problems.
-}
 
-
-\section{Future Plans}
-\cvitem{}{
-Plan to pursue a PhD in Applied Mathematics, focusing on Statistics or Partial Differential Equations (PDEs), with an open mind for meaningful applications.
+\cventry{2019 -- 2020}{\textbf{Core Member (ML Developer) \& Teaching Assistant}}{COTAI}{Ho Chi Minh City}{}{
+\begin{itemize}[leftmargin=1.5em, nosep]
+    \item Designed and managed the \textit{Pre-Practitioner} course (Python for ML, basic mathematics).
+    \item Teaching Assistant for the \textit{Practitioner} course; improved exercises and supported TensorFlow-based and PyTorch-based labs.
+    \item Supported internal operational tasks and contributed code to internal ML projects; designed and maintained relational database schemas, optimizing queries and indexes for production workloads.
+\end{itemize}
 }
 
-
-
-
-
-% \section{Referees}
-% \cvitem{Dr. Dang Tuan Hiep}{
-% Faculty of Mathematics and Informatics, Dalat University, \emaillink{hiepdt@dlu.edu.vn}, website \httplink{https://sites.google.com/site/hiepdangmath}
-% }
+\cventry{Sep 2017 -- Sep 2024}{\textbf{Back End Developer}}{Personalisation Hub}{Sydney, Australia (Remote)}{}{
+\begin{itemize}[leftmargin=1.5em,nosep]
+    \item Developed backend services for targeted retail media and user engagement systems.
+    \item Built data-processing components in Go for historical/statistical datasets and internal reporting/visualization.
+    \item Contributed to integration of AI/agent-based components into backend workflows.
+\end{itemize}
+}
 
 % \newpage
-% \section{Mathematics Coursework Transcript}
+% \section{Appendix: B.Sc. Mathematics Coursework Transcript}
 
 % \begin{tabularx}{\textwidth}{@{}c c X c c c c@{}}
 % \toprule
-% \# & \hspace{5mm}Course Code\hspace{5mm} & Course Title & \hspace{5mm}Credits\hspace{5mm} & \hspace{5mm}Score\hspace{5mm} & \hspace{5mm}GPA\hspace{5mm} & Letter\\
-%   & & & & (10-pt) & (4-pt) & Grade \\
+% \# & \hspace{5mm}\textbf{Course Code}\hspace{5mm} & \textbf{Course Title} & \hspace{5mm}\textbf{Credits}\hspace{5mm} & \hspace{5mm}\textbf{Score}\hspace{5mm} & \hspace{5mm}\textbf{GPA}\hspace{5mm} & \textbf{Letter}\\
+%   & & & & (10-pt) & (4-pt) & \textbf{Grade} \\
 % \midrule
 % 1  & TN1008D  & Discrete Mathematics                      & 4 & 8.6 & 4 & A \\
 % 2  & TN1102D  & Analysis 1                                & 4 & 7.0 & 3 & B \\
@@ -131,7 +144,7 @@ Plan to pursue a PhD in Applied Mathematics, focusing on Statistics or Partial D
 % 5  & TN2105D  & Practice of Algebra and Analytic Geometry 1 & 2 & 9.0 & 4 & A \\
 % 6  & TN2106D  & Analysis 2                                & 4 & 6.4 & 2 & C \\
 % 7  & TN2107D  & Problems in Analysis 2                    & 2 & 9.0 & 4 & A \\
-% 8  & TN2108D  & Algebra and Analytic Geometry 2           & 4 & 8.0 & 3 & B \\x
+% 8  & TN2108D  & Algebra and Analytic Geometry 2           & 4 & 8.0 & 3 & B \\
 % 9  & TN3101D  & General Algebra                           & 4 & 8.8 & 4 & A \\
 % 10 & TN3203D  & Functional Analysis                       & 4 & 8.8 & 4 & A \\
 % 11 & TN3204D  & Numerical Analysis                        & 4 & 9.0 & 4 & A \\
@@ -152,5 +165,22 @@ Plan to pursue a PhD in Applied Mathematics, focusing on Statistics or Partial D
 % \bottomrule
 % \end{tabularx}
 
+% \section{Appendix: MFVMA Transcript}
+% \begin{tabularx}{\textwidth}{@{}c X l c@{}}
+%     \toprule
+%     \#&\hspace{6mm}\textbf{Course Title} & \textbf{Professor} & \textbf{Score (/20)} \\
+%     \midrule
+%     1 & \hspace{5mm} Advanced Probability & Prof. Marc Peign\'e & \textbf{16.20} \\
+%     2 & \hspace{5mm} Theoretical Partial Differential Equations & Prof. Ga\"el Raoul & 13.00 \\
+%     3 & \hspace{5mm} Advanced Statistics & Prof. Laurent Delsol & \textbf{19.25} \\
+%     4 & \hspace{5mm} Modelling and High-Performance Scientific Computing & Prof. Igor Chollet & \textbf{14.50} \\
+%     5 & \hspace{5mm} Mathematical Aspects of Data Science & Prof. Le Thi Hoai An & \textbf{17.50} \\
+%     6 & \hspace{5mm} Optimization and Control & Prof. Olivier Ley & \textbf{15.50} \\
+%     7 & \hspace{5mm} Optimization for Machine Learning & Prof. Mounir Haddou & 14.50 \\
+%     \midrule
+%     \multicolumn{3}{r}{\textbf{Total Score (Top 5 Subjects)}} & \textbf{82.95} \\
+%     \multicolumn{3}{r}{\textbf{GPA (4-point scale equivalent)}} & \textbf{3.32} \\
+%     \bottomrule
+% \end{tabularx}
 
 \end{document}
